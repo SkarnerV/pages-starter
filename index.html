@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Pages Starter — a tiny static site template</title>
+    <meta
+      name="description"
+      content="A minimal, dependency-free static site starter that deploys in one command."
+    />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="./">◆ Pages Starter</a>
+      <nav class="nav">
+        <a href="#features">Features</a>
+        <a href="#quickstart">Quick start</a>
+        <button
+          class="theme-toggle"
+          id="theme-toggle"
+          type="button"
+          aria-label="Toggle color theme"
+          title="Toggle color theme"
+        >
+          <span class="theme-icon" aria-hidden="true">◐</span>
+        </button>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero">
+        <p class="eyebrow">Static site starter</p>
+        <h1>Ship a tiny, fast page<br />in one command.</h1>
+        <p class="lede">
+          No framework, no build step, no dependencies. Three files you can read
+          in two minutes — a solid base for landing pages, docs, demos and
+          experiments.
+        </p>
+        <div class="actions">
+          <a class="btn primary" href="#quickstart">Get started</a>
+          <a class="btn" href="#features">See what's inside</a>
+        </div>
+      </section>
+
+      <section id="features" class="features">
+        <h2>What's inside</h2>
+        <div class="grid">
+          <article class="card">
+            <h3>Zero dependencies</h3>
+            <p>
+              Plain HTML, CSS and a sprinkle of JavaScript. Nothing to install,
+              nothing to compile.
+            </p>
+          </article>
+          <article class="card">
+            <h3>Light &amp; dark</h3>
+            <p>
+              Respects your system theme and remembers your choice in
+              localStorage.
+            </p>
+          </article>
+          <article class="card">
+            <h3>Responsive by default</h3>
+            <p>
+              Fluid type, a centered layout and a grid that collapses gracefully
+              on small screens.
+            </p>
+          </article>
+          <article class="card">
+            <h3>Deploy in one command</h3>
+            <p>
+              Publish it as a static Pages site with
+              <code>coze-dev deploy</code>, or host it anywhere that serves
+              files.
+            </p>
+          </article>
+        </div>
+      </section>
+
+      <section id="quickstart" class="quickstart">
+        <h2>Quick start</h2>
+        <ol class="steps">
+          <li>
+            <p>Clone or use this template:</p>
+            <pre><code>git clone https://github.com/SkarnerV/pages-starter.git
+cd pages-starter</code></pre>
+          </li>
+          <li>
+            <p>Preview locally — any static server works:</p>
+            <pre><code>python3 -m http.server 8080
+# then open http://localhost:8080</code></pre>
+          </li>
+          <li>
+            <p>Edit <code>index.html</code>, <code>styles.css</code> and <code>app.js</code> to make it yours.</p>
+          </li>
+          <li>
+            <p>Deploy it:</p>
+            <pre><code>coze-dev deploy --application-type pages --yes</code></pre>
+          </li>
+        </ol>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <p>
+        Built with <span class="heart" aria-hidden="true">♥</span> and plain
+        files · <span id="year">2026</span>
+      </p>
+    </footer>
+
+    <script src="./app.js"></script>
+  </body>
+</html>
